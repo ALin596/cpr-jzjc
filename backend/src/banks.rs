@@ -29,7 +29,7 @@ const MAX_BUNDLE: usize = 1024 * 1024;
 const MAX_PART: usize = 8 * 1024 * 1024;
 const CHUNK: usize = 180000;
 /// Base64 chunks of one stored bank; the state namespace holds at most 16 MiB in total.
-pub const MAX_CHUNKS: usize = 40;
+pub const MAX_CHUNKS: usize = 50;
 #[derive(Clone, Serialize, Deserialize)]
 pub struct Model {
     pub id: String,
