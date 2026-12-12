@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
-  "publisher": "personal",
+  "publisher": "custom",
   "name": "modeltrace-health",
-  "displayName": "账号降智检测",
+  "displayName": "账号降智检测-custom",
   "version": "2.1.12",
   "description": "lm-detector 账户检测、自动复测、定时检查与指纹库在线更新",
   "license": "MIT",
